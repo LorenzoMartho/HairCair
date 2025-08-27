@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Hair-Cair</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html" class="active">Contato</a></li>
+                    <li><a href="#" id="cart-btn">Carrinho (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="contato container">
+        <h2>Fale Conosco</h2>
+        <p>Adoramos ouvir você! Suas avaliações e comentários são essenciais para que possamos melhorar continuamente
+            nossos produtos e serviços. Ao nos enviar sua opinião, você nos ajuda a entender melhor suas necessidades,
+            garantindo que cada experiência com a Hair-Cair seja ainda mais incrível. Compartilhe sugestões, elogios
+            ou críticas construtivas — sua voz faz toda a diferença!</p>
+
+        <form id="contact-form">
+            <label for="name">Nome:</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+
+            <label for="message">Mensagem:</label>
+            <textarea id="message" rows="5" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+        <p id="form-msg"></p>
+    </section>
+
+
+    <div id="cart" class="cart">
+        <div class="cart-header">
+            <h2>Seu Carrinho</h2>
+            <button id="close-cart" class="cart-close">✖</button>
+        </div>
+        <ul id="cart-items"></ul>
+        <p>Total: R$ <span id="cart-total">0.00</span></p>
+        <button id="checkout-btn" class="checkout-btn">Finalizar Compra</button>
+    </div>
+
+    <br>
+    <br>
+    <br>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                <h3>Hai</h3>
+                <p>Na Hair-Cair, cuidamos do seu cabelo com produtos de alta qualidade e atendimento personalizado.
+                    Traga saúde, brilho e hidratação para seus fios todos os dias!</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <p>Email: contato@shampooshop.com</p>
+                <p>Telefone: (11) 99999-9999</p>
+                <p>Endereço: Rua dos Cabelos, 123 - São Paulo, SP</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Siga-nos</h3>
+                <a href="#" target="_blank">Instagram</a> |
+                <a href="#" target="_blank">Facebook</a> |
+                <a href="#" target="_blank">Twitter</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Hair-Cair. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script>
+        const form = document.getElementById('contact-form');
+        const formMsg = document.getElementById('form-msg');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formMsg.textContent = `Obrigado, ${document.getElementById('name').value}! Sua mensagem foi enviada.`;
+            form.reset();
+        });
+    </script>
+</body>
+
+</html>

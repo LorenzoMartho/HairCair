@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Shampoos</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <h1 class="logo">Hair-Cair</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="#" id="cart-btn">Carrinho (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Splash Screen -->
+    <div id="splash-screen">
+        <div class="splash-content">
+            <h1>Hair-Cair</h1>
+            <p>A melhor loja de todas de produtos de cabelo</p>
+            <div class="loader"></div>
+            <button id="start-btn">Iniciar Site</button>
+        </div>
+    </div>
+
+    <!-- Mensagem animada com imagem -->
+    <div id="love-msg">
+        <img src="assets/Mari.jpg" alt="Coração" id="love-img">
+        <p>Te amamos prof Mariana ❤️</p>
+    </div>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h2>Cuide do seu cabelo com qualidade!</h2>
+        <p>Encontre shampoos para todos os tipos de cabelo.</p>
+    </section>
+
+    <!-- PRODUTOS -->
+    <section class="produtos container">
+        <h2>Nossos Produtos</h2>
+        <div class="produtos-grid">
+            <div class="produto" data-name="Shampoo Brilho" data-price="29.90">
+                <img src="assets/Shampoo.png" alt="Shampoo Brilho">
+                <h3>Shampoo Brilho</h3>
+                <p>R$ 29,90</p>
+                <button class="add-cart">Adicionar ao Carrinho</button>
+            </div>
+            <div class="produto" data-name="Shampoo Nutrição" data-price="35.50">
+                <img src="assets/Creme.png" alt="Shampoo Nutrição">
+                <h3>Creme Nutrição</h3>
+                <p>R$ 35,50</p>
+                <button class="add-cart">Adicionar ao Carrinho</button>
+            </div>
+            <div class="produto" data-name="Shampoo Hidratante" data-price="32.00">
+                <img src="assets/Hidratante.png" alt="Shampoo Hidratante">
+                <h3>Hidratante</h3>
+                <p>R$ 32,00</p>
+                <button class="add-cart">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="about-text">
+        <h3>Hair-Cair</h3>
+        <p>Na <strong>Hair-Cair</strong>, cuidamos do seu cabelo com produtos de alta qualidade e atendimento
+            personalizado. Traga saúde, brilho e hidratação para seus fios todos os dias!</p>
+        <p>Nosso projeto nasceu da paixão de cinco empreendedores dedicados: <strong>Pedro, Lorenzo, Julia, Laura e
+                Manuela</strong>. Cada um trouxe criatividade, dedicação e amor pelo cuidado capilar, tornando a
+            ShampooShop uma marca confiável e inovadora. Juntos, buscamos oferecer produtos que encantem os clientes e
+            proporcionem experiências únicas de cuidado e beleza.</p>
+    </div>
+
+
+    <!-- CARRINHO -->
+    <div id="cart" class="cart">
+        <div class="cart-header">
+            <h2>Seu Carrinho</h2>
+            <button id="close-cart" class="cart-close">✖</button>
+        </div>
+        <ul id="cart-items"></ul>
+        <p>Total: R$ <span id="cart-total">0.00</span></p>
+        <button id="checkout-btn" class="checkout-btn">Finalizar Compra</button>
+    </div>
+
+    <!-- Tela de confirmação -->
+    <div id="success-overlay">
+        <div class="success-content">
+            <h2>Compra Finalizada!</h2>
+            <p>Obrigado por comprar na Hair-Cair! Seus produtos estão a caminho 😍</p>
+            <div class="success-animation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <button id="close-success">Fechar</button>
+        </div>
+    </div>
+
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                <h3>Hair-Cair</h3>
+                <p>Na Hair-Cair, cuidamos do seu cabelo com produtos de alta qualidade e atendimento personalizado.
+                    Traga saúde, brilho e hidratação para seus fios todos os dias!</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Links Rápidos</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contato</h3>
+                <p>Email: contato@shampooshop.com</p>
+                <p>Telefone: (11) 99999-9999</p>
+                <p>Endereço: Rua dos Cabelos, 123 - São Paulo, SP</p>
+            </div>
+
+            <div class="footer-social">
+                <h3>Siga-nos</h3>
+                <a href="#" target="_blank">Instagram</a> |
+                <a href="#" target="_blank">Facebook</a> |
+                <a href="#" target="_blank">Twitter</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025 Hair-Cair. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
